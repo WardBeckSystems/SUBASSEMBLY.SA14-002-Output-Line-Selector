@@ -6,15 +6,6 @@ Ward-Beck Systems sub-assembly SA14-002, 1980. A circuit-board assembly used ins
 
 [L1202A](https://wardbecksystems.github.io/WBSps.ca/PAGES/L1202A.html) · [M207](https://wardbecksystems.github.io/WBSps.ca/PAGES/M207.html) · [M462](https://wardbecksystems.github.io/WBSps.ca/PAGES/M462.html) · [M480C](https://wardbecksystems.github.io/WBSps.ca/PAGES/M480C.html) · [M481B](https://wardbecksystems.github.io/WBSps.ca/PAGES/M481B.html) · [M485B](https://wardbecksystems.github.io/WBSps.ca/PAGES/M485B.html) · [M487](https://wardbecksystems.github.io/WBSps.ca/PAGES/M487.html)
 
-| Folder | What is in it |
-|---|---|
-| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
-| [MECHANICAL/](MECHANICAL/) | board outlines, brackets, assemblies |
-| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
-| [MANUALS/](MANUALS/) | parts lists, manual pages |
-| [PHOTOS/](PHOTOS/) | photographs of the board |
-| [OCR/](OCR/) | the note of every file |
-
 ## Drawings (in the module and console repos)
 
 - [1980 - 1980-1989 - 14-002-02-001 - CONTROL INI ARM.jpg](https://wardbecksystems.github.io/WBSps.ca/Consoles/1980-1989/1980-1989/1980%20-%201980-1989%20-%2014-002-02-001%20-%20CONTROL%20INI%20ARM.jpg)
