@@ -6,6 +6,10 @@ Ward-Beck Systems sub-assembly SA14-002, 1980. A circuit-board assembly used ins
 
 [L1202A](https://wardbecksystems.github.io/WBSps.ca/PAGES/L1202A.html) · [M207](https://wardbecksystems.github.io/WBSps.ca/PAGES/M207.html) · [M462](https://wardbecksystems.github.io/WBSps.ca/PAGES/M462.html) · [M480C](https://wardbecksystems.github.io/WBSps.ca/PAGES/M480C.html) · [M481B](https://wardbecksystems.github.io/WBSps.ca/PAGES/M481B.html) · [M485B](https://wardbecksystems.github.io/WBSps.ca/PAGES/M485B.html) · [M487](https://wardbecksystems.github.io/WBSps.ca/PAGES/M487.html)
 
+| Folder | What is in it |
+|---|---|
+| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
+
 ## Variants
 
 Drawing numbers read `14-002-tt-sss`: tt the kind of drawing (02 schematic, 06 component layout …), sss the variant (001 this board, 002 A, 003 B …).
