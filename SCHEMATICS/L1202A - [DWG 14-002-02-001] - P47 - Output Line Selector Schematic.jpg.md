@@ -10,7 +10,7 @@ Wiki page: [L1202A](../../../../PAGES/L1202A.md)
 ## Title block (found by software, read by eye)
 
 
-- **Original file:** `WBSps.env/WBS Photos-1-001/L1202A - P47 - Output Line Selector Schematic.jpg`
+- **Original file:** `WBSps.env/WBS Photos-1-001/L1202A - [DWG 14-002-02-001] - P47 - Output Line Selector Schematic.jpg`
 - **SHA-256:** `76e6dfbae850ce0a1dd9dfd5e773c34c8ec7db031326418f29d2095904471256`
 - **Size:** 60,896 bytes
 - **Pages:** 1
@@ -67,7 +67,7 @@ DRN PM ENG Hrw ckd APp SCALE
 
 ```json
 {
- "file": "Consoles/Models/L1202A/L1202A - P47 - Output Line Selector Schematic.jpg",
+ "file": "Consoles/Models/L1202A/L1202A - [DWG 14-002-02-001] - P47 - Output Line Selector Schematic.jpg",
  "sha256": "76e6dfbae850ce0a1dd9dfd5e773c34c8ec7db031326418f29d2095904471256",
  "kind": "module",
  "models": [
